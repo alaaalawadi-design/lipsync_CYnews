@@ -1,4 +1,37 @@
-checkpoints/**
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# environments
+venv/
+lipsync_env/
+.env
+
+# models
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# datasets
+data/
+datasets/
+
+# videos
+*.mp4
+*.wav
+*.avi
+
+# interpolation outputs
+interpolation/*.mp4
+
+# logs
+logs/
+wandb/
+
+# checkpoints
+checkpoints/checkpoints/**
 temp/**
 **/__pycache__/
 data/ref_videos/ref_frames_data.pkl
