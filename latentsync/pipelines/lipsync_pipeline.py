@@ -523,7 +523,7 @@ class LipsyncPipeline(DiffusionPipeline):
 
 
     def add_silent_to_audio(self, audio_path, audio_sample_rate, tmp_audio_path):
-        audio = AudioSegment.from_file(audio_path, format="wav")
+        audio = AudioSegment.from_file(audio_path)
         number_of_samples = 4480
         duration_of_silence = (1000 * number_of_samples) / audio_sample_rate  
         silent_segment = AudioSegment.silent(duration=duration_of_silence, frame_rate=audio_sample_rate)

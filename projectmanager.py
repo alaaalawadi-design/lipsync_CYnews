@@ -24,7 +24,10 @@ class ProjectManager:
         self.whisper_small_model_path = self.models_dir / "whisper" / "small.pt"
         self.whisper_tiny_model_path = self.models_dir / "whisper" / "tiny.pt"
         self.detector_path = self.models_dir 
-        self.ref_video_path = self.data_dir / "ref_videos" / "ksa_man_interpolated.mp4"
+        # self.ref_video_path = self.data_dir / "ref_videos" / "ksa_man_interpolated.mp4"
+        # self.ref_video_path = "/home/administrator/disk2/abdelrahman/data/videos/mostafa_saad_10s.mp4"
+        self.ref_video_path = "/home/administrator/disk2/abdelrahman/LatentSync16_Cy/LatentSync/data/Vidoes_sprint6/2.mp4"
+
         self.saved_ref_video_data_path = self.data_dir / "ref_videos" / "ref_frames_data.pkl"
         self.silent_video_path = self.data_dir / "ref_videos" / "silent.mp4" 
 

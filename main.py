@@ -85,7 +85,9 @@ if __name__ == "__main__":
     
     import time 
     s_time = time.time()
-    audio_path = "/home/administrator/disk2/alaa/GeneAI2/latentsync_production/cysync/data/waves/intro_saudi_male.wav"
+    # audio_path = "/home/administrator/disk2/alaa/GeneAI2/latentsync_production/cysync/data/waves/intro_saudi_male.wav"
+    audio_path = "/home/administrator/disk2/abdelrahman/LatentSync16_Cy/LatentSync/data/audios_sprint6/a2.wav"
+
     save_path = "/home/administrator/disk2/alaa/GeneAI2/latentsync_production/cysync/"
     # backgrounds = ['morning', 'night', 'noon', 'sunset']
     backgrounds = ['sunset']
